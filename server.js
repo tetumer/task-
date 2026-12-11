@@ -8,7 +8,7 @@ const {
 } = require("./slack");
 
 app.use(session({
-  secret: "moonstar",
+  secret: process.env.SESSION_SECRET.
   resave: false,
   saveUninitialized: false
 }));
